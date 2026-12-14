@@ -1,1 +1,1 @@
-{"success":true,"metrics":{"shippedYesterday":0,"pickingOrders":{"total":16,"completelyFillable":11,"partiallyFillable":5},"shippingOrders":{"total":8,"oldOrders":2,"hasOldOrders":true}},"timestamp":"2026-12-13T04:47:57.845Z","cached":true,"fromFile":true,"cacheAge":89}
+{"success":true,"metrics":{"shippedYesterday":0,"pickingOrders":{"total":19,"completelyFillable":14,"partiallyFillable":5},"shippingOrders":{"total":8,"oldOrders":8,"hasOldOrders":true}},"timestamp":"2026-12-14T03:56:15.390Z","cached":true,"fromFile":true,"cacheAge":89}
