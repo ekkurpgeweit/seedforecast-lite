@@ -1,3 +1,3 @@
 :HL["/seedforecast-lite/_next/static/chunks/0gwovtdrq-k2d.css","style"]
 1:[["children",{"s":"__PAGE__","h":160}]]
-0:{"b":"WxcFz7AKY2opwY0AMcqrn","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"5qsWuuyB-Oe-9y12M0w0t","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
